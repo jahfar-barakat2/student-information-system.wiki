@@ -63,7 +63,7 @@
 - **Architecture:** Implemented Singleton pattern for `Database` class to manage connections.
 - **Repository Pattern:** Created `StudentRepository` to separate SQL logic from business logic.
 - **Transactions:** Used `pqxx::work` for atomic INSERT/UPDATE operations to ensure data integrity.
-- **CRUD:** Implemented `addStudent`, `listStudents`, `updateStudent`, `deleteStudent`.
+- **CRUD:** Implemented `save`, `listStudents`, `updateStudent`, `deleteStudent`.
 
 ### 🚀 Status
 - [x] Database connection stable
