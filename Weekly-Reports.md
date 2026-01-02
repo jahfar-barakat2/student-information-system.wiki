@@ -39,3 +39,38 @@
 ### 🔗 Docker Hub Links
 - App: https://hub.docker.com/r/user/sis-app
 - DB: https://hub.docker.com/r/user/sis-db
+
+
+
+
+
+
+
+
+
+
+
+## Weekly Activity Report - Week 3
+**Date:** 02/01/2026
+
+### 🎯 Goals
+- Implement Database Connection (libpqxx)
+- Develop CRUD Operations
+- Implement Transaction Management
+- Refactor Code to Repository Pattern
+
+### 🛠 Technical Details
+- **Architecture:** Implemented Singleton pattern for `Database` class to manage connections.
+- **Repository Pattern:** Created `StudentRepository` to separate SQL logic from business logic.
+- **Transactions:** Used `pqxx::work` for atomic INSERT/UPDATE operations to ensure data integrity.
+- **CRUD:** Implemented `addStudent`, `listStudents`, `updateStudent`, `deleteStudent`.
+
+### 🚀 Status
+- [x] Database connection stable
+- [x] CRUD functions operational
+- [x] Code refactored into include/src structure
+- [x] CMake build system configured
+
+### 📝 Next Steps
+- Write Unit Tests
+- Finalize Documentation
